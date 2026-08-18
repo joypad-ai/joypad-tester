@@ -22,7 +22,7 @@ or the CI/release wiring.
 ├── LICENSE.md           # MIT, covers repo scaffolding + any future common/
 ├── README.md            # top-level overview
 ├── .github/
-│   ├── FUNDING.yml      # Sponsor button → RobertDaleSmith
+│   ├── FUNDING.yml      # Sponsor button → joypad-ai
 │   └── workflows/
 │       ├── verify-build.yml   # matrix CI for every push/PR
 │       └── release.yml        # tag-driven per-console releases
