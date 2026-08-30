@@ -101,7 +101,7 @@ void jt_video_begin_frame(void)
 {
     if (out_mode == JT_OUT_240P) {
         saved_fb = vram_s;                 /* real 320x240 back buffer */
-        vram_s   = (uint16 *)offscreen;    /* redirect the 640x480 draw */
+        vram_s   = (uint16_t *)offscreen;  /* redirect the 640x480 draw */
     }
 }
 
